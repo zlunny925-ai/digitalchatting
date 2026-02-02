@@ -19,7 +19,7 @@ export default async function handler(req, res) {
     }
 
     // Create a ChatKit session (Beta) with your workflow ID
-    const r = await fetch("https://api.openai.com/v1/chatkit/sessions", {
+    const r = await fetch("https://yourdomain.com/wp-json/sprfc-assistant/v1/chatkit-session", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
